@@ -175,3 +175,15 @@ th { font-family: var(--font-head); font-weight: 700; background: var(--panel); 
 .gallery figure { margin: 0; }
 .gallery img { display: block; width: 100%; height: auto; border-radius: 0.75rem; border: 2px solid var(--glass); background: #222; }
 .gallery figcaption { font-size: 0.95rem; color: var(--ink-soft); margin-top: 0.5rem; line-height: 1.4; }
+
+/* Manual con una captura por explicación */
+.paso { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem; margin: 0 0 2.25rem; max-width: 46rem; align-items: start; }
+.paso img { display: block; width: 100%; height: auto; border-radius: 0.75rem; border: 2px solid var(--glass); background: #222; }
+.paso h4 { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; line-height: 1.25; margin: 0 0 0.5rem; }
+.paso p { margin: 0 0 0.75rem; }
+.paso ul { margin: 0 0 0.75rem; padding-left: 1.2rem; }
+.paso li { margin-bottom: 0.35rem; }
+@media (max-width: 40rem) {
+  .paso { grid-template-columns: 1fr; gap: 0.9rem; }
+  .paso img { max-width: 14rem; }
+}
